@@ -33,7 +33,7 @@ DSA-AlgoVisualizer/
 ├── array_worker.py          # Background worker for array operations
 ├── sorting_worker.py        # Background worker for sorting algorithms
 └── ADDING_ALGORITHMS.md     # Guide for adding new algorithms
-
+```
 ## Screenshots
 
 ### 1. Landing Page
